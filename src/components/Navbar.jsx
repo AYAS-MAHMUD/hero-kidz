@@ -10,7 +10,10 @@ export default function Navbar() {
         <Navlink href={"/"}>Home</Navlink>
       </li>
       <li>
-        <Navlink href={"/about"}>About</Navlink>
+        <Navlink href={"/product"}>Products</Navlink>
+      </li>
+      <li>
+        <Navlink href={"/Blog"}>Blog</Navlink>
       </li>
       <li>
         <Navlink href={"/contact"}>Contact</Navlink>

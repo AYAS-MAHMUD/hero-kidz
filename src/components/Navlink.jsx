@@ -5,7 +5,7 @@ import React from 'react'
 
 const Navlink = ({href,children}) => {
     const pathname = usePathname()
-  return <Link className={`${pathname.startsWith(href) && "text-red-500"}`} href={href}>{children}</Link>
+  return <Link className={`${pathname === href && "text-red-500"}`} href={href}>{children}</Link>
 }
 
 export default Navlink
