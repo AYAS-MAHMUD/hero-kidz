@@ -1,8 +1,11 @@
-import Image from "next/image";
+// import Image from "next/image";
 import products from "@/data/toys.json";
+import { Link } from 'next/link';
+// import { getProduts } from "@/action/server/product";
 
 const Products = async () => {
-  // const products = (await getProducts()) || [];
+  // const products = (await getProduts()) || [];
+  // console.log(products)
   return (
     <div className="px-10 py-10">
       {/* Title */}
@@ -69,10 +72,12 @@ const Products = async () => {
                 </div>
 
                 {/* Button */}
-                <button className="btn btn-primary bg-amber-500 text-black w-full mt-2">
-                  Add to Cart
-                </button>
-                <button className="btn btn-primary bg-gray-400 text-black w-full mt-2">
+
+                  <button className="btn btn-primary bg-amber-500 text-black w-full mt-2">
+                    Add to Cart
+                  </button>
+
+                <button  className="btn btn-primary bg-gray-400 text-black w-full mt-2">
                   View Details
                 </button>
               </div>
